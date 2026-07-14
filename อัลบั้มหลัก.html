@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css?family=Itim" rel="stylesheet">
+
+    <title>Document</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    font-family:"Itim";
+    box-sizing: border-box;
+}
+.logo{
+    width:25%;
+    height: 100%;
+    top:  100%;
+
+}
+nav {
+    width: 100%;
+    padding: 1rem 32%;
+    top: 100%;
+    display: flex;
+    color: #2e2c2d;
+    text-decoration: none;
+    justify-content: space-between;
+  }
+
+nav a{
+    font-size: 1.15rem;
+    color: #2e2c2d;
+    text-decoration: none;
+    padding: 0.3rem ;
+    
+}
+.header {
+  display: flex;
+  width: 100%;
+  padding: 30px 150px;
+  justify-content: space-between;
+  align-items: center;
+}
+    /* CSS for sidebar */
+    #sidebar {
+        height: 100%;
+        width: 0;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: #111;
+        overflow-x: hidden;
+        transition: 0.5s;
+        padding-top: 60px;
+        z-index: 1;
+    }
+
+    #sidebar a {
+        padding: 10px 15px;
+        text-decoration: none;
+        font-size: 20px;
+        color: #818181;
+        display: block;
+        transition: 0.3s;
+    }
+
+    #sidebar a:hover {
+        color: #f1f1f1;
+    }
+
+    #sidebar .close-btn {
+        position: absolute;
+        top: 0;
+        right: 25px;
+        font-size: 36px;
+        margin-left: 50px;
+    }
+
+    #main {
+        transition: margin-left 0.5s;
+        padding: 16px;
+        z-index: 0
+    }
+
+    /* CSS for sidebar button */
+    .sidebar-btn {
+        display: inline-block;
+        margin-top: 20px;
+        font-size: 24px;
+        cursor: pointer;
+        color: white;
+        background-color: #111;
+        border: none;
+        padding: 10px 15px;
+    }
+
+    .sidebar-btn:hover {
+        background-color: #333;
+    }
+.alb{
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+.image-alb{
+    width: 60%;
+    padding: 30px;
+    transform: translate(-10%,-19%);
+    margin: 70px;
+    height: auto;
+}
+.text-alb{
+    padding: 20px;
+    box-sizing: border-box; 
+    transform: translate(-10% ,25%);
+}
+
+.background-main{
+    display: flex;
+    width: 100%;  
+    transform: translate(0%,2%);
+    padding: 50px 0;
+}
+.image-alb{
+    display: flex;
+    width: 150px; /* กำหนดขนาดของวงกลม */
+    height: 150px;
+    border-radius: 50%; /* ทำให้มีรูปร่างเป็นวงกลม */
+    overflow: hidden; /* ลบส่วนที่เกินขอบของวงกลม */
+    box-shadow: 0 0 70px rgba(255, 255, 255, 0.3); /* กำหนดเงา */
+    margin-right: 20px; /* ระยะห่างจากข้อความ */
+    width: 32%;
+    padding: 30px;
+    transform: translate(50%,-19%);
+    margin: 70px;
+    height: auto;
+}
+.text-alb{
+    padding: 20px;
+    box-sizing: border-box; 
+    transform: translate(-60% ,11%);
+    max-width: 40%; /* กำหนดความกว้างสูงสุดของคอลัมน์ข้อความ */
+    padding: 20px;
+    box-sizing: border-box; /* จัดการเพื่อให้ padding ไม่เพิ่มเนื้อหาไปยังความกว้างที่กำหนด */
+}
+.container {
+    background-color: #47df47; 
+    border-radius: 40px; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); 
+    padding: 1.5px;
+    width: 9%;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-size: 40%;
+    transform: translate(420%,-300%);
+  }
+
+  .icon {
+    width: 50px;
+    height: 50px;
+    margin-right: 1px;
+    border-radius: 500%;
+  }
+
+  .text {
+    text-align: left;
+  }
+ 
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/1/1a/4EVEForAye.png">
+            <a href="webpage.html">หน้าหลัก</a>
+            <a href="song.html">เพลง</a>
+            <a href="อัลบั้มหลัก.html">อัลบั้ม</a>
+            <a href="https://workpointtoday.com/7member-4eve/">สมาชิก</a>
+            <a href="เรา.html">เกี่ยวกับเรา</a>
+        </nav>
+    </header>
+
+    <div id="sidebar">
+        <a href="javascript:void(0)" class="close-btn" onclick="closeNav()">&times;</a>
+        <a href="webpage.html">หน้าหลัก</a>
+        <a href="mind.html">MIND</a>
+            <a href="jo.html">JORIN</a>
+            <a href="ta.html">TAAOEM</a>
+            <a href="ha.html">HANNAH</a>
+            <a href="fa.html">FAI</a>
+            <a href="ph.html">PUNCH</a>
+            <a href="ah.html">AHEYE</a>
+
+
+    </div>
+    
+    <div id="main">
+        <button class="sidebar-btn" onclick="openNav()">&#9776; </button>
+    </div>
+</header>
+<div>
+    <h1 style="text-align: center;color: rgb(59, 162, 206) ;">THE FIRST ALBUM</h1>
+</div class="album">
+    <div class="background-main">
+        <div >
+         <div class="background" style=" display: flex; height: 320px;background: linear-gradient(rgba(72, 184, 249, 0.5), rgba(5, 152, 181, 0.5));">
+            <div >
+                <img  class="image-alb" src="https://image.joox.com/JOOXcover/0/95a5e53ff2912a73/1000" alt="Your Image">
+            </div>
+            <div style="color: rgb(0, 0, 0);" class="text-alb">
+                <h2>THE FIRST ALBUM</h2>
+                <p>ศิลปิน 4EVE <br>9 เพลง <br><br>
+                    - 4EVER 
+                    - BOMB! 
+                    - LIKE A BLING 
+                    - NO ONE 
+                    - วัดปะหล่ะ? (TEST ME) 
+                    - CASUAL 
+                    - Oohlala! (一二三四) 
+                    - Lookin Lookin 
+                    - วันแรกของวันที่เหลือ (BONUS TRACK) 
+                </p>
+                <iframe style="border-radius:12px;margin-left: 110%;margin-top: -18%;" src="https://open.spotify.com/embed/artist/3aBwCcP4CB8M6S7YV8QkOg?utm_source=generator&theme=0" width="40%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+        </div>
+        </div> 
+    </div>
+    <div class="container">
+        <div class="icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="60%" height="100%" fill="currentColor" class="bi bi-play-circle-fill" viewBox="0 0 16 16">
+                <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M6.79 5.093A.5.5 0 0 0 6 5.5v5a.5.5 0 0 0 .79.407l3.5-2.5a.5.5 0 0 0 0-.814z"/>
+              </svg>
+        </div>
+        <div class="text">
+          <a style="text-decoration: none;color: black;" href="อัลบั้ม1.html"><h1>ดูทั้งหมด</h1></a>
+        </div>
+      </div>
+
+</div>
+<h1 style="text-align: center;color: rgb(241, 54, 85) ;"> SPECIAL ALBUM ‘TRICK OR TREAT’</h1>
+
+<div class="background-main">
+    <div >
+     <div class="background" style=" display: flex; height: 320px;background: linear-gradient(rgba(223, 43, 43, 0.5), rgba(114, 0, 0, 0.5));">
+        <div >
+            <img  class="image-alb" src="https://geo-media.beatsource.com/image_size/1400x1400/3/7/7/3773053f-4392-4279-b2cd-50ad8d886c3e.jpg" alt="Your Image">
+        </div>
+        <div style="color: rgb(11, 14, 14);" class="text-alb">
+            <h2 >SPECIAL ALBUM ‘TRICK OR TREAT’</h2>
+            <p>ศิลปิน 4EVE <br>4 เพลง <br><br>
+                - Booty Bomb 
+                - Trick Or Treat 
+                - ภาพหลอน (REELS) 
+                - Nobody's Perfect 
+                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;
+                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;
+            </p>
+            <iframe style="border-radius:12px;margin-left: 110%;margin-top: -20%;" src="https://open.spotify.com/embed/artist/3aBwCcP4CB8M6S7YV8QkOg?utm_source=generator&theme=0" width="40%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+    </div>
+    </div> 
+</div>
+<div class="container">
+    <div class="icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="60%" height="100%" fill="currentColor" class="bi bi-play-circle-fill" viewBox="0 0 16 16">
+            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M6.79 5.093A.5.5 0 0 0 6 5.5v5a.5.5 0 0 0 .79.407l3.5-2.5a.5.5 0 0 0 0-.814z"/>
+          </svg>
+    </div>
+    <div class="text">
+        <a style="text-decoration: none;color: black;" href="อัลบั้ม2.html"><h1>ดูทั้งหมด</h1></a>    </div>
+  </div>
+</div>
+<h1 style="text-align: center;color: rgb(109, 104, 245) ;">LESS IS MORE ALBUM</h1>
+
+<div class="background-main">
+    <div >
+     <div class="background" style=" display: flex; height: 320px;background: linear-gradient(rgba(92, 64, 232, 0.5), rgba(14, 1, 116, 0.5));">
+        <div >
+            <img  class="image-alb" src="https://image.joox.com/JOOXcover/0/571eab08d7cdf57b/1000" alt="Your Image">
+
+        </div>
+        <div style="color: rgb(0, 0, 0);" class="text-alb">
+            <h2>Less is More Album</h2>
+            <p>ศิลปิน 4EVE <br>4 เพลง <br><br>
+                - ข้อยกเว้น (EXCEPTIONAL) 
+                - Boutchya 
+                - LESS IS MORE “สิ่งเล็กน้อย” 
+                - Jackpot
+                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;
+                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;
+            
+            </p>
+            <iframe style="border-radius:12px;margin-left: 110%;margin-top: -20%;" src="https://open.spotify.com/embed/artist/3aBwCcP4CB8M6S7YV8QkOg?utm_source=generator&theme=0" width="40%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+        </div>
+    </div>
+    </div> 
+</div>
+<div class="container">
+    <div class="icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="60%" height="100%" fill="currentColor" class="bi bi-play-circle-fill" viewBox="0 0 16 16">
+            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M6.79 5.093A.5.5 0 0 0 6 5.5v5a.5.5 0 0 0 .79.407l3.5-2.5a.5.5 0 0 0 0-.814z"/>
+          </svg>
+    </div>
+    <div class="text">
+        <a style="text-decoration: none;color: black;" href="อัลบั้ม3.html"><h1>ดูทั้งหมด</h1></a>    </div>
+  </div>
+</div>
+<h1 style="text-align: center;color: rgb(231, 165, 68) ;">4EVE NOW OR NEVER</h1>
+
+<div class="background-main">
+    <div >
+     <div class="background" style=" display: flex; height:320px;background: linear-gradient(rgba(243, 172, 66, 0.5), rgba(237, 144, 5, 0.5));">
+        <div >
+            <img  class="image-alb" src="https://pbs.twimg.com/media/GFoJfODbEAAjpyj.jpg:large" alt="Your Image">
+        </div>
+        <div style="color: rgb(9, 9, 9);" class="text-alb">
+            <h2>4eve Now or Never</h2>
+            <p>ศิลปิน 4EVE <br>6 เพลง <br><br>
+                - หยดน้ำตา ( TEARS )	
+                - Life Boy (พูดไปก็ไลฟ์บอย)
+                - I LIKE BOYS
+                - ไปล้อเล่นไกลๆ (Not Kidding)
+                - Vroom Vroom
+                - Hot 2 Hot
+                 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;
+                &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;
+            </p>
+            <iframe style="border-radius:12px;margin-left: 110%;margin-top: -25%;" src="https://open.spotify.com/embed/artist/3aBwCcP4CB8M6S7YV8QkOg?utm_source=generator&theme=0" width="40%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+        </div>
+    </div>
+    </div> 
+</div>
+<div class="container">
+    <div class="icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="60%" height="100%" fill="currentColor" class="bi bi-play-circle-fill" viewBox="0 0 16 16">
+            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M6.79 5.093A.5.5 0 0 0 6 5.5v5a.5.5 0 0 0 .79.407l3.5-2.5a.5.5 0 0 0 0-.814z"/>
+          </svg>
+    </div>
+    <div class="text">
+        <a style="text-decoration: none;color: black;" href="อัลบั้ม4.html"><h1>ดูทั้งหมด</h1></a>    </div>
+  </div>
+</div>
+
+
+<script>
+    function openNav() {
+        document.getElementById("sidebar").style.width = "250px";
+        document.getElementById("main").style.marginLeft = "250px";
+    }
+
+    function closeNav() {
+        document.getElementById("sidebar").style.width = "0";
+        document.getElementById("main").style.marginLeft = "0";
+    }
+</script>
+</body>
+</html>

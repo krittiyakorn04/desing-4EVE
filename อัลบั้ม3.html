@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css?family=Itim" rel="stylesheet">
+
+    <title>Document</title>
+    <style>
+    * {
+    margin: 0;
+    padding: 0;
+    font-family:"Itim";
+    box-sizing: border-box;
+    
+}
+.logo{
+    width:25%;
+    height: 100%;
+    top:  100%;
+
+}
+nav {
+    width: 100%;
+    padding: 1rem 32%;
+    top: 100%;
+    display: flex;
+    color: #2e2c2d;
+    text-decoration: none;
+    justify-content: space-between;
+  }
+
+nav a{
+    font-size: 1.15rem;
+    color: #2e2c2d;
+    text-decoration: none;
+    padding: 0.3rem ;
+    
+}
+.header {
+  display: flex;
+  width: 100%;
+  padding: 30px 150px;
+  justify-content: space-between;
+  align-items: center;
+}
+    /* CSS for sidebar */
+    #sidebar {
+        height: 100%;
+        width: 0;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: #111;
+        overflow-x: hidden;
+        transition: 0.5s;
+        padding-top: 60px;
+        z-index: 1;
+    }
+
+    #sidebar a {
+        padding: 10px 15px;
+        text-decoration: none;
+        font-size: 20px;
+        color: #818181;
+        display: block;
+        transition: 0.3s;
+    }
+
+    #sidebar a:hover {
+        color: #f1f1f1;
+    }
+
+    #sidebar .close-btn {
+        position: absolute;
+        top: 0;
+        right: 25px;
+        font-size: 36px;
+        margin-left: 50px;
+    }
+
+    #main {
+        transition: margin-left 0.5s;
+        padding: 16px;
+        z-index: 0
+    }
+
+    /* CSS for sidebar button */
+    .sidebar-btn {
+        display: inline-block;
+        margin-top: 20px;
+        font-size: 24px;
+        cursor: pointer;
+        color: white;
+        background-color: #111;
+        border: none;
+        padding: 10px 15px;
+    }
+
+    .sidebar-btn:hover {
+        background-color: #333;
+    }
+    .imgalb{
+    display: flex;
+    width: 80%;
+    padding: 30px;
+    transform: translate(12%,-7%);
+    margin: 10px;
+    height: auto;
+  }
+  .image-alb{
+    width: 60%;
+    padding: 30px;
+    transform: translate(20%,-20%);
+    margin: 70px;
+    height: auto;
+}
+.text-alb{
+    padding: 20px;
+    box-sizing: border-box; 
+    transform: translate(-20% ,24%);
+}
+.alb{
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+.big-video {
+    width: 60%; /* กำหนดขนาดของวิดีโอใหญ่ */
+    margin-left: 18%; /* เพื่อให้มีช่องว่างระหว่างวิดีโอ */
+    margin-top: 10%;
+  }
+
+  .small-video {
+    display: flex;
+    width: 25%; /* กำหนดขนาดของวิดีโอเล็ก */
+    margin-left: 65%; /* เพื่อให้มีช่องว่างระหว่างวิดีโอ */
+    margin-top: -20%;
+    margin-bottom: 22%;
+  }
+    </style>
+</head>
+<body>
+  <header>
+    <nav>
+        <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/1/1a/4EVEForAye.png">
+        <a href="webpage.html">หน้าหลัก</a>
+        <a href="song.html">เพลง</a>
+        <a href="อัลบั้มหลัก.html">อัลบั้ม</a>
+        <a href="https://workpointtoday.com/7member-4eve/">สมาชิก</a>
+        <a href="เรา.html">เกี่ยวกับเรา</a>
+    </nav>
+    <div id="sidebar">
+        <a href="javascript:void(0)" class="close-btn" onclick="closeNav()">&times;</a>
+        <a href="webpage.html">หน้าหลัก</a>
+        <a href="mind.html">MIND</a>
+            <a href="jo.html">JORIN</a>
+            <a href="ta.html">TAAOEM</a>
+            <a href="ha.html">HANNAH</a>
+            <a href="fa.html">FAI</a>
+            <a href="ph.html">PUNCH</a>
+            <a href="ah.html">AHEYE</a>
+
+
+    </div>
+    
+    <div id="main">
+        <button class="sidebar-btn" onclick="openNav()">&#9776; </button>
+    </div>
+</header>
+    <div>
+        <img class="imgalb" src="https://i.ytimg.com/vi/nkDf4XwNP6Y/maxresdefault.jpg">
+    </div>
+
+    <div class="background-main">
+      <div >
+       <div class="background" style="margin-left: 100px; display: flex;height:362.5px; width: 1350px;background: linear-gradient(rgba(177, 172, 172, 0.5), rgba(0,0,0,0.5));"></div>
+       <div class="background" style=" margin-left: 280px;margin-top: -362px;display: flex;height:362.5px; width: 1000px;background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0,0,0,0.5));">
+          <div >
+              <img  class="image-alb" src="https://i.scdn.co/image/ab67616d0000b273865e05df203da2eb03f808c3" alt="Your Image">
+          </div>
+          <div style="color: azure;" class="text-alb">
+              <h2>Less is More Album</h2>
+              <br>
+              <p>                - ข้อยกเว้น (EXCEPTIONAL) 
+                - Boutchya 
+                - LESS IS MORE “สิ่งเล็กน้อย” 
+                - Jackpot</p>
+          </div>
+      </div>
+      </div> 
+    </div>
+</div>
+<div class="alb-mian">
+  <div class="video-container">
+      <div class="big-video">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/FSBzxwCGyvE?si=qwNhsmzqyshu2PyT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>      </div>
+      <div class="small-video">
+        <iframe width="250" height="140" src="https://www.youtube.com/embed/X0_5pfDufQk?si=b2z8X-mQUM1eh0sp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+              <div class="small-video">
+                <iframe width="250" height="140" src="https://www.youtube.com/embed/0WkWBwDUgDg?si=HLlR-XoSz1S4T_oE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>    </div>
+
+    <div class="video-container">
+      <div class="big-video">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/JonRazHwvc0?si=HFYCd8f40NK9Eb1y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+              <div class="small-video">
+                <iframe width="250" height="140" src="https://www.youtube.com/embed/q8EONDSICzU?si=fF6-u0LUR8L8Vr9_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> </div>      
+                 <div class="small-video">
+                  <iframe width="250" height="140" src="https://www.youtube.com/embed/dxQPLB_oeG8?si=DpODtShCLEMIVxcq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <div class="video-container">
+      <div class="big-video">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/a4R36sCCZz8?si=psGChvdE029sW2jw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <div class="small-video">
+          <iframe width="250" height="140" src="https://www.youtube.com/embed/_dTQ6wWOkJw?si=wWXjF840mLJ_Wxja" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> </div>
+          <div class="small-video">
+            <iframe width="250" height="140" src="https://www.youtube.com/embed/FbLzwh2Ylv4?si=wFINXOSWxm1KzQ4O" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>    </div>
+
+    <div class="video-container">
+      <div class="big-video">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/6mlKoykV3SU?si=FaCnS9Q3UW2zpcCB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <div class="small-video">
+          <iframe width="250" height="140" src="https://www.youtube.com/embed/HzFa3_nk3xk?si=2ChIS1XoMv7M59LL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+          <div class="small-video">
+            <iframe width="250" height="140" src="https://www.youtube.com/embed/NOpU-rcfz1o?si=skAxfH4FlAPXBwoM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>   </div>
+
+
+</div>
+<script>
+  function openNav() {
+      document.getElementById("sidebar").style.width = "250px";
+      document.getElementById("main").style.marginLeft = "250px";
+  }
+
+  function closeNav() {
+      document.getElementById("sidebar").style.width = "0";
+      document.getElementById("main").style.marginLeft = "0";
+  }
+</script>
+</body>
+</html>

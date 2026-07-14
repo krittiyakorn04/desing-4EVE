@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+<link href="https://fonts.googleapis.com/css?family=Itim" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    font-family:"Itim";
+    box-sizing: border-box;
+}
+.logo{
+    width:25%;
+    height: 100%;
+    top:  100%;
+
+}
+nav {
+    width: 100%;
+    padding: 1rem 32%;
+    top: 100%;
+    display: flex;
+    color: #2e2c2d;
+    text-decoration: none;
+    justify-content: space-between;
+  }
+
+nav a{
+    font-size: 1.15rem;
+    color: #2e2c2d;
+    text-decoration: none;
+    padding: 0.3rem ;
+    
+}
+.header {
+  display: flex;
+  width: 100%;
+  padding: 30px 150px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.music{
+    
+width: 70%;
+transform: translate(25%,2%);
+margin-top: 70px;
+}
+.image-alb{
+    display: flex;
+    width: 100px; /* กำหนดขนาดของวงกลม */
+    height: 10px;
+    border-radius: 50%; /* ทำให้มีรูปร่างเป็นวงกลม */
+    overflow: hidden; /* ลบส่วนที่เกินขอบของวงกลม */
+    box-shadow: 0 0 20px rgba(24, 43, 62, 0.3); /* กำหนดเงา */
+    margin-right: 20px; /* ระยะห่างจากข้อความ */
+    width: 20%;
+    padding: 5px;
+    transform: translate(100%,20%);
+    margin: 70px;
+    height: auto;
+}
+.text-alb{
+    transform: translate(10%,-150px);
+    font-size: 18px;
+    text-align: center;
+    margin-right: 10px;
+}
+    /* CSS for sidebar */
+    #sidebar {
+        height: 100%;
+        width: 0;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: #111;
+        overflow-x: hidden;
+        transition: 0.5s;
+        padding-top: 60px;
+        z-index: 1;
+    }
+
+    #sidebar a {
+        padding: 10px 15px;
+        text-decoration: none;
+        font-size: 20px;
+        color: #818181;
+        display: block;
+        transition: 0.3s;
+    }
+
+    #sidebar a:hover {
+        color: #f1f1f1;
+    }
+
+    #sidebar .close-btn {
+        position: absolute;
+        top: 0;
+        right: 25px;
+        font-size: 36px;
+        margin-left: 50px;
+    }
+
+    #main {
+        transition: margin-left 0.5s;
+        padding: 16px;
+        z-index: 0
+    }
+
+    /* CSS for sidebar button */
+    .sidebar-btn {
+        display: inline-block;
+        margin-top: 20px;
+        font-size: 24px;
+        cursor: pointer;
+        color: white;
+        background-color: #111;
+        border: none;
+        padding: 10px 15px;
+    }
+
+    .sidebar-btn:hover {
+        background-color: #333;
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/1/1a/4EVEForAye.png">
+            <a href="webpage.html">หน้าหลัก</a>
+            <a href="song.html">เพลง</a>
+            <a href="อัลบั้มหลัก.html">อัลบั้ม</a>
+            <a href="https://workpointtoday.com/7member-4eve/">สมาชิก</a>
+            <a href="เรา.html">เกี่ยวกับเรา</a>
+        </nav>
+    </header>
+    <div id="sidebar">
+        <a href="javascript:void(0)" class="close-btn" onclick="closeNav()">&times;</a>
+        <a href="webpage.html">หน้าหลัก</a>
+        <a href="mind.html">MIND</a>
+            <a href="jo.html">JORIN</a>
+            <a href="ta.html">TAAOEM</a>
+            <a href="ha.html">HANNAH</a>
+            <a href="fa.html">FAI</a>
+            <a href="ph.html">PUNCH</a>
+            <a href="ah.html">AHEYE</a>
+
+
+    </div>
+
+        <div id="sidebar">
+            <a href="javascript:void(0)" class="close-btn" onclick="closeNav()">&times;</a>
+            <a href="webpage.html">หน้าหลัก</a>
+            <a href="#">MIND</a>
+            <a href="#">JORIN</a>
+            <a href="#">TAAOEM</a>
+            <a href="#">HANNAH</a>
+            <a href="#">FAI</a>
+            <a href="#">PUNCH</a>
+            <a href="#">AHEYE</a>
+
+
+        </div>
+        
+        <div id="main">
+            <button class="sidebar-btn" onclick="openNav()">&#9776; </button>
+        </div>
+    </header>
+
+    <div class="music">
+        <img class="image-alb" src="https://image.joox.com/JOOXcover/0/95a5e53ff2912a73/1000" alt="Image 1">
+        <div style="color: rgb(49, 120, 159 );text-align: center;" class="text-alb">
+            <h2>THE FIRST ALBUM</h2>
+        </div>
+     <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/7vkbUrFpRknEceEWrc993X?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+     <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/6oqUHt0rK5ox4nw90LTlpC?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+     <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/1VK1fnQbEZzhw3bD11W8PY?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+     <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/52xz9JPg1oGgrtotBuLlB7?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>    
+     <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4m72K740TLVYovBWJmTTt3?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+     <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4D77D4716hhSMfkWT6kCqE?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+     <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0vgBjLQclC85b3pKVtzdtR?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+     <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/5UYQOg2fkVSpjejGXgkfS3?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+     <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/1AeNYaQD2CRa32VswzflOZ?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+
+    <div class="music">
+        <img class="image-alb" src="https://geo-media.beatsource.com/image_size/1400x1400/3/7/7/3773053f-4392-4279-b2cd-50ad8d886c3e.jpg" alt="Image 2">
+        <div style="color: rgb(177, 61, 61);text-align: center;" class="text-alb">
+            <h2>SPECIAL ALBUM </h2>
+            <h2>    ‘TRICK OR TREAT’</h2>
+        </div>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/3KkJ7oa4xbCwUecvuj9DxK?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/026cQbdJ3jyvsriVKWixrO?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0Ijl6kt4bj0ZylR9DBCWmY?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/2l8gUc4dUnrpJE9TTfshci?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+
+    <div class="music">
+        <img  class="image-alb" src="https://i.scdn.co/image/ab67616d0000b273865e05df203da2eb03f808c3" alt="Your Image">
+        <div style="color: rgb(11, 47, 120);text-align: center;" class="text-alb">
+            <h2>Less is More Album</h2>
+        </div>
+        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0T7uw5pfozE3gvom4ALE8D?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/2HH3EYgwHjM8ama77pYtNu?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/58ViLaYQWchYq9vMfW5Prk?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4rRdf1zm1Iqjznlbrml2GZ?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+
+<div style="margin-bottom: 5%;" class="music">
+    <img class="image-alb" src="https://scontent.fkkc2-1.fna.fbcdn.net/v/t39.30808-6/426808877_897761105692440_477245090337064401_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=5f2048&_nc_ohc=SXSHfJK4tbQAX9lrJY9&_nc_ht=scontent.fkkc2-1.fna&oh=00_AfA2SpbU2krRu7mGKzMc-zxm_V9-gW4e2y52P0gsvey_dQ&oe=66071EC4" alt="Image 4">
+    <div style="color: rgb(145, 72, 12);text-align: center;" class="text-alb">
+        <h2>4eve Now or Never</h2>
+    </div>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0mItaHP6FLRrRO6xrWwJc1?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>    
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/6PBIcQaSWsv3EBExPSk9H3?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/51M1VWU6EMuNBGPfce03sZ?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4YbyUda6Zsjk76hDfgH3CP?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0VMIePtO3EfeOFuXwmCw9B?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/3eUgJRHtoCxg9T0wV49gKo?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</div>
+
+<div  class="music">
+    <img class="image-alb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVJP_pIAil0vGvWzlgRRzpjQR0bvZl3jkYw8X7w7DE5mbal1gIirOyOOIF7cmRGNp4k40xNbEIx353i2UDG7VzMCpjmg3-UiyPP0KVDAsws3joA2dpYa73sHkeZB5nZ2kDf6ts_OPiU32HZgaaGyN55C_pZSQXIGwBiEv4imr3JZdDMB_PF1IV6EwUCLIA/s1501/Screenshot_20240224-003827~2.png" alt="Image 4">
+    <div style="color: rgb(168, 135, 84);text-align: center;transform: translate(7%,-150px);" class="text-alb">
+        <h2>Single พิเศษ</h2>
+    </div>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/1mRJURIKV7XmKoHif2i8jl?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4jXtIU0Bp44DDqeKapCQMP?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/2j5fCX90N2VKYmX9PnMI1T?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/45w2AStWwqGIQJQPQkEEeq?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/71Pv0yK8OVdsnxiC5BSaEa?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/2mkwWrCvmj1rjG0VbbtjON?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</div>
+
+
+<script>
+    function openNav() {
+        document.getElementById("sidebar").style.width = "250px";
+        document.getElementById("main").style.marginLeft = "250px";
+    }
+
+    function closeNav() {
+        document.getElementById("sidebar").style.width = "0";
+        document.getElementById("main").style.marginLeft = "0";
+    }
+</script>
+</body>
+</html>
